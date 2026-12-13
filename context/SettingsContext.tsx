@@ -185,7 +185,7 @@ export function SettingsProvider({ children }: { children: ReactNode }) {
         project_name_ar: projectData.project_name_ar || 'مشروع جديد',
         virtual_tour_url:
           projectData.virtual_tour_url ||
-          'https://app.seekbeak.com/v/Xw1bK444z5k',
+          'https://app.seekbeak.com/v/LrqVwMx81bp',
         company_logo_url: projectData.company_logo_url || activeProject.company_logo_url || '/city-scale-logo.png',
         whatsapp_number: projectData.whatsapp_number || '201000000000',
         primary_color: projectData.primary_color || '#6366f1',
